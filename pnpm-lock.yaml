@@ -167,7 +167,7 @@ importers:
   .:
     devDependencies:
       renovate:
-        specifier: ^45.23.2
+        specifier: ^45.24.5
         version: 45.28.3(supports-color@7.2.0)(typanion@3.14.0)
 
 packages:
