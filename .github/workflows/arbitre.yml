@@ -1,4 +1,4 @@
-name: jactionlint
+name: arbitre
 
 on:
   pull_request:
@@ -12,7 +12,7 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  jactionlint:
+  arbitre:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -25,5 +25,5 @@ jobs:
       # mise.toml is the source of tool versions.
       - uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
         with:
-          install_args: jactionlint
-      - run: jactionlint --format github
+          install_args: arbitre
+      - run: arbitre --format github
